@@ -1,0 +1,5 @@
+--- Hall Current Sensor Calibration Parameters (12-bit ADC: 0-4095) ---
+Equation: Current (A) = m * RAW + c
+
+m (Gain)     = 0.01500407
+c (Constant) = -31.51092681
