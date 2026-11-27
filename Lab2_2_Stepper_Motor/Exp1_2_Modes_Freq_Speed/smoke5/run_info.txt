@@ -1,0 +1,8 @@
+date: 26-Nov-2026 20:07:28
+Vref_V: 0.400
+COM: COM11
+N0_assumed: 200
+DIR: 0
+t_stop_s: 3
+trials: 1
+smoke_test: 1
