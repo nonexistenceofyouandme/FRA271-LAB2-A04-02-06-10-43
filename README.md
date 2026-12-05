@@ -1,13 +1,19 @@
 # FRA271 Lab 2: Actuators (Group A04)
 
-โครงสร้างโฟลเดอร์สำหรับส่งงานและจัดเก็บผลการทดลอง:
+รายวิชา FRA271 Robotics Modelling and Experimentation
 
-- `Lab2_1_DC_Motor/` — การทดลอง Brushed DC Motor
-  - `Exp1_Current_Calibration/` — Signal Conditioning & Hall Current Sensor Calibration
-  - `Exp2_3_Torque_Characteristics/` — Motor Constants ($K_t, K_e, R$), Stall Torque ($\tau_{ST}$) และ Motor Characteristic Curves
-  - `Exp4_PWM_Control/` — การวิเคราะห์ผลของ PWM Frequency & Duty Cycle
-  - `Exp5_HBridge_Modes/` — การเปรียบเทียบ Sign-Magnitude vs Locked Anti-Phase
-  - `Exp6_FFT_LPF_Bode/` — การวิเคราะห์ FFT, ออกแบบ Low-Pass Filter และ Bode Plot
-- `Lab2_2_Stepper_Motor/` — การทดลอง Stepper Motor
-- `Lab2_3_BLDC_Motor/` — การทดลอง Brushless DC Motor
-- `FRA271_LAB2_ACTUATOR_FRAB12-main/` — Firmware, Simulink (`MotorXploer.slx`), และไฟล์ต้นฉบับจากวิชา
+## เริ่มอ่านที่นี่
+
+| ต้องการ | ไฟล์ |
+|---|---|
+| รายงานฉบับส่ง | [report/A04.pdf](report/A04.pdf) (ต้นฉบับ [report/A04.docx](report/A04.docx)) |
+| Lab 2.1 Brushed DC Motor | [Lab2_1_DC_Motor/](Lab2_1_DC_Motor/README.md) |
+| Lab 2.2 Stepper Motor | [Lab2_2_Stepper_Motor/](Lab2_2_Stepper_Motor/README.md) |
+| Lab 2.3 BLDC Motor | [Lab2_3_BLDC_Motor/](Lab2_3_BLDC_Motor/README.md) |
+| โมเดล Simulink, firmware, ไฟล์จากวิชา | `FRA271_LAB2_ACTUATOR_FRAB12-main/` (สคริปต์อ้างชื่อนี้ ห้ามเปลี่ยน) |
+
+## เครื่องมือ
+
+- MATLAB R2026a, Simulink (`DC Motor and Stepper/MotorXploer.slx`), บอร์ด NUCLEO-G474RE
+- สคริปต์เก็บข้อมูล**สั่งมอเตอร์จริง** ตรวจพอร์ต COM การต่อสาย และไฟเลี้ยงก่อนรัน
+- สคริปต์ `plot_*`, `analyze_*` และ `exp5_lap_estimate.m` ใช้ข้อมูลที่บันทึกไว้ ไม่สั่งฮาร์ดแวร์

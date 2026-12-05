@@ -1,0 +1,25 @@
+﻿config_id,recorded_at_with_timezone,parameter,value,unit,evidence,status
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,pilot_version,6.4.2,,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,board_reported_sdk,6.3.2,,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,port,COM7,,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,baud,1843200,baud,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,state,IDLE,,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,mechanical_speed,0,rpm,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,speed_reference_before_trial,1476,rpm,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,bus_voltage_readback,12,V,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,temperature_readback,31,degC,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,control_type,6STEP,,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,motor_label,A2212 13T,,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,nominal_voltage_label,12,V,Motor Pilot UI observed before start,observed_UI_not_independent_measurement
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,timebase,1,ms/div,L23_A_setup_01.png,observed_screenshot_physical_probe_unconfirmed
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,CH1_CH2_CH3_vertical_scale,20,V/div,L23_A_setup_01.png,observed_screenshot_physical_probe_unconfirmed
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,CH1_CH2_CH3_probe_menu,10,X,L23_A_setup_01.png,observed_screenshot_physical_probe_unconfirmed
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,sample_rate_display,250,MSa/s,L23_A_setup_01.png,observed_screenshot_physical_probe_unconfirmed
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,record_length_display,3.5,Mpoints,L23_A_setup_01.png,observed_screenshot_physical_probe_unconfirmed
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,trigger_source,CH3,,L23_A_setup_01.png,observed_screenshot_physical_probe_unconfirmed
+A_SETUP_01,2026-11-26T23:53:53.824420+07:00,trigger_level_display,-10,V,L23_A_setup_01.png,observed_screenshot_physical_probe_unconfirmed
+A_T01_SETUP,2026-11-27T00:04:14.590454+07:00,timebase,5,ms/div,User confirmation 2026-11-27,user_reported
+A_T01_SETUP,2026-11-27T00:04:14.590454+07:00,physical_and_menu_probe_ratio,10,X,User confirmation 2026-11-27,user_reported
+A_T01_SETUP,2026-11-27T00:04:14.590454+07:00,channel_mapping,CH1=point1;CH2=point2;CH3=point3;GND per manual,,User confirmation 2026-11-27,user_reported
+A_T01_SETUP,2026-11-27T00:04:14.590454+07:00,speed_reference_before_start,2004,rpm,Pilot UI/register SPEED_REF,observed
+A_T02_SCOPE,2026-11-27T00:46:05.700936+07:00,trigger_level_CH3,0,V,A_T02 screenshot set,observed_screenshot

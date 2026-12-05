@@ -1,0 +1,9 @@
+# MATLAB/Simulink build output
+slprj/
+*.slxc
+*.asv
+*.original
+# Office lock files
+~$*
+# local archive, not for submission
+_archive/

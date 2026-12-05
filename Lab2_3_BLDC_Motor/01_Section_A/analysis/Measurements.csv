@@ -1,0 +1,40 @@
+﻿trial_id,capture_id,channel_pair,measurement,value,unit,N_cycles,method,uncertainty,uncertainty_definition,notes
+A_T01R1,A_T01R1_period10,CH1,delta_t_10cycles,42.9,ms,10,scope time cursors on repeating rising envelope,,Not evaluated; timebase accuracy and cursor placement uncertainty pending,p=7 configured assumption; 1/deltaX on screen is frequency/10; derived digits not accuracy claim
+A_T01R1,A_T01R1_period10,CH1,electrical_period,4.29,ms,10,scope time cursors on repeating rising envelope,,Not evaluated; timebase accuracy and cursor placement uncertainty pending,p=7 configured assumption; 1/deltaX on screen is frequency/10; derived digits not accuracy claim
+A_T01R1,A_T01R1_period10,CH1,electrical_frequency,233.10023310023308,Hz,10,scope time cursors on repeating rising envelope,,Not evaluated; timebase accuracy and cursor placement uncertainty pending,p=7 configured assumption; 1/deltaX on screen is frequency/10; derived digits not accuracy claim
+A_T01R1,A_T01R1_period10,CH1,speed_from_BEMF_p7,1998.0019980019977,rpm,10,scope time cursors on repeating rising envelope,,Not evaluated; timebase accuracy and cursor placement uncertainty pending,p=7 configured assumption; 1/deltaX on screen is frequency/10; derived digits not accuracy claim
+A_T01R1,A_T01R1_phase12,CH1->CH2,phase12_delay,1.44,ms,,Time cursor on same type rising-envelope edge; angle=360*delay/4.290ms,,Not evaluated; cursor placement/timebase/local period variability pending,CH2 lags CH1; period from10-cycle mean of same frozen acquisition; not independent repeat
+A_T01R1,A_T01R1_phase12,CH1->CH2,phase12_lag_angle,120.83916083916083,deg_electrical,,Time cursor on same type rising-envelope edge; angle=360*delay/4.290ms,,Not evaluated; cursor placement/timebase/local period variability pending,CH2 lags CH1; period from10-cycle mean of same frozen acquisition; not independent repeat
+A_T01R1,A_T01R1_phase23,CH2->CH3,phase23_delay,1.46,ms,,Cursor rising-envelope edges;360*delay/4.290ms,,Pending; shared CH2 placement differs20us vs phase12,"Accepted at image resolution,not exact identical edge placement;20us equivalent1.678deg,not calibrated uncertainty"
+A_T01R1,A_T01R1_phase23,CH2->CH3,phase23_lag_angle,122.51748251748252,deg_electrical,,Cursor rising-envelope edges;360*delay/4.290ms,,Pending; shared CH2 placement differs20us vs phase12,"Accepted at image resolution,not exact identical edge placement;20us equivalent1.678deg,not calibrated uncertainty"
+A_T01R1,A_T01R1_phase31,CH3->CH1next,phase31_delay,1.42,ms,,Displayed cursors;phase uses10-cycle meanTe4.290ms,,Pending cursor/timebase/local period uncertainty,CH2 shared edge differs20us across images;sum not exactly contiguous
+A_T01R1,A_T01R1_phase31,CH3->CH1next,phase31_lag_angle,119.16083916083916,deg_electrical,,Displayed cursors;phase uses10-cycle meanTe4.290ms,,Pending cursor/timebase/local period uncertainty,CH2 shared edge differs20us across images;sum not exactly contiguous
+A_T01R1,A_T01R1_phase31,all_three_pairs,three_pair_delay_sum,4.32,ms,,Displayed cursors;phase uses10-cycle meanTe4.290ms,,Pending cursor/timebase/local period uncertainty,CH2 shared edge differs20us across images;sum not exactly contiguous
+A_T01R1,A_T01R1_phase31,all_three_pairs,three_pair_angle_sum,362.5174825174825,deg_electrical,,Displayed cursors;phase uses10-cycle meanTe4.290ms,,Pending cursor/timebase/local period uncertainty,CH2 shared edge differs20us across images;sum not exactly contiguous
+A_T01R1,A_T01R1_period_local,CH1,local_electrical_period,4.3,ms,1,Scope cursors on same frozen waveform,,Not evaluated; cursor placement/timebase accuracy unresolved,Local period not an independent repeat
+A_T01R1,A_T01R1_period_local,CH1,local_electrical_frequency,232.5581395348837,Hz,1,Scope cursors on same frozen waveform,,Not evaluated; cursor placement/timebase accuracy unresolved,Local period not an independent repeat
+A_T01R1,A_T01R1_period_local,CH1,local_vs_mean_period_difference,0.01,ms,1,Scope cursors on same frozen waveform,,Not evaluated; cursor placement/timebase accuracy unresolved,Local period not an independent repeat
+A_T02,A_T02_period10,CH1,delta_t_10cycles,42.8,ms,10,Scope time cursors,,Pending instrument/placement uncertainty,
+A_T02,A_T02_period10,CH1,electrical_period,4.28,ms,10,Scope time cursors,,Pending instrument/placement uncertainty,
+A_T02,A_T02_period10,CH1,electrical_frequency,233.6448598130841,Hz,10,Scope time cursors,,Pending instrument/placement uncertainty,
+A_T02,A_T02_period10,CH1,speed_from_BEMF_p7,2002.6702269692926,rpm,10,Scope time cursors,,Pending instrument/placement uncertainty,
+A_T02,A_T02_phase12,CH1->CH2,phase12_delay,1.42,ms,,Scope cursors;angle usesTe4.280ms,,Uncertainty pending,Shared edge timestamps consistent; period_local original invalid and excluded
+A_T02,A_T02_phase12,CH1->CH2,phase12_lag_angle,119.43925233644859,deg_electrical,,Scope cursors;angle usesTe4.280ms,,Uncertainty pending,Shared edge timestamps consistent; period_local original invalid and excluded
+A_T02,A_T02_phase23,CH2->CH3,phase23_delay,1.44,ms,,Scope cursors;angle usesTe4.280ms,,Uncertainty pending,Shared edge timestamps consistent; period_local original invalid and excluded
+A_T02,A_T02_phase23,CH2->CH3,phase23_lag_angle,121.12149532710279,deg_electrical,,Scope cursors;angle usesTe4.280ms,,Uncertainty pending,Shared edge timestamps consistent; period_local original invalid and excluded
+A_T02,A_T02_phase31,CH3->CH1next,phase31_delay,1.42,ms,,Scope cursors;angle usesTe4.280ms,,Uncertainty pending,Shared edge timestamps consistent; period_local original invalid and excluded
+A_T02,A_T02_phase31,CH3->CH1next,phase31_lag_angle,119.43925233644859,deg_electrical,,Scope cursors;angle usesTe4.280ms,,Uncertainty pending,Shared edge timestamps consistent; period_local original invalid and excluded
+A_T02,A_T02_period_local_v2,CH1,local_electrical_period,4.28,ms,1,matching rising-envelope edges,,Uncertainty pending,Both endpoints shifted-20us relative to phase-set endpoints;duration unchanged
+A_T03,A_T03_period10,CH1,delta_t_10cycles,42.7,ms,10,Scope cursor,,Uncertainty pending,
+A_T03,A_T03_period10,CH1,electrical_period,4.27,ms,10,Scope cursor,,Uncertainty pending,
+A_T03,A_T03_period10,CH1,electrical_frequency,234.19203747072598,Hz,10,Scope cursor,,Uncertainty pending,
+A_T03,A_T03_period10,CH1,speed_from_BEMF_p7,2007.3603211776513,rpm,10,Scope cursor,,Uncertainty pending,
+A_T03,A_T03_phase12,CH1->CH2,phase12_delay,1.4,ms,,Scope cursor,,Uncertainty pending,
+A_T03,A_T03_phase12,CH1->CH2,phase12_lag_angle,118.0327868852459,deg_electrical,,Scope cursor,,Uncertainty pending,
+A_T03,A_T03_phase23,CH2->CH3,phase23_delay,1.44,ms,,Scope cursor,,Uncertainty pending,
+A_T03,A_T03_phase23,CH2->CH3,phase23_lag_angle,121.40515222482436,deg_electrical,,Scope cursor,,Uncertainty pending,
+A_T03,A_T03_phase31,CH3previous->CH1,phase31_delay,1.48,ms,,Scope cursor,,Uncertainty pending,Previous-cycle pair;do not treat as same-cycle closure
+A_T03,A_T03_phase31,CH3previous->CH1,phase31_lag_angle,124.77751756440281,deg_electrical,,Scope cursor,,Uncertainty pending,Previous-cycle pair;do not treat as same-cycle closure
+A_T03,A_T03_phase31_v2,CH3->nextCH1,phase31_same_cycle_delay,1.42,ms,1,scope cursor on same frozen capture,,instrument/cursor uncertainty not calibrated,earlier original images retained as invalid or other-cycle
+A_T03,A_T03_phase31_v2,CH3->nextCH1,phase31_same_cycle_lag,119.71896955503514,deg_electrical,1,scope cursor on same frozen capture,,instrument/cursor uncertainty not calibrated,earlier original images retained as invalid or other-cycle
+A_T03,A_T03_period_local_v2,CH1,local_electrical_period,4.28,ms,1,scope cursor on same frozen capture,,instrument/cursor uncertainty not calibrated,earlier original images retained as invalid or other-cycle

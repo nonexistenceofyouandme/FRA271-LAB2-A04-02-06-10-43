@@ -1,0 +1,74 @@
+{
+  "trial": "B_T01",
+  "target_rpm": 3000,
+  "ui_reference_set_by_user_rpm": 3025,
+  "register_reference_rpm": 3024,
+  "start_clicked_utc": "2026-11-26T18:16:53.298Z",
+  "source": "ST Motor Pilot V6.4.2 UI Registers polling",
+  "samples": [
+    {
+      "time": "2026-11-26T18:18:17.383Z",
+      "speed_rpm": 2934,
+      "reference_rpm": 3024,
+      "bus_v": 12,
+      "temperature_c": 33,
+      "faults": 0
+    },
+    {
+      "time": "2026-11-26T18:18:18.026Z",
+      "speed_rpm": 3030,
+      "reference_rpm": 3024,
+      "bus_v": 12,
+      "temperature_c": 33,
+      "faults": 0
+    },
+    {
+      "time": "2026-11-26T18:18:18.669Z",
+      "speed_rpm": 2958,
+      "reference_rpm": 3024,
+      "bus_v": 12,
+      "temperature_c": 33,
+      "faults": 0
+    },
+    {
+      "time": "2026-11-26T18:18:19.318Z",
+      "speed_rpm": 2958,
+      "reference_rpm": 3024,
+      "bus_v": 12,
+      "temperature_c": 33,
+      "faults": 0
+    },
+    {
+      "time": "2026-11-26T18:18:19.972Z",
+      "speed_rpm": 2958,
+      "reference_rpm": 3024,
+      "bus_v": 12,
+      "temperature_c": 33,
+      "faults": 0
+    },
+    {
+      "time": "2026-11-26T18:18:20.611Z",
+      "speed_rpm": 2958,
+      "reference_rpm": 3024,
+      "bus_v": 12,
+      "temperature_c": 33,
+      "faults": 0
+    },
+    {
+      "time": "2026-11-26T18:18:21.259Z",
+      "speed_rpm": 3054,
+      "reference_rpm": 3024,
+      "bus_v": 12,
+      "temperature_c": 33,
+      "faults": 0
+    },
+    {
+      "time": "2026-11-26T18:18:21.896Z",
+      "speed_rpm": 3054,
+      "reference_rpm": 3024,
+      "bus_v": 12,
+      "temperature_c": 33,
+      "faults": 0
+    }
+  ]
+}

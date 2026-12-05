@@ -1,0 +1,7 @@
+﻿trial_id,capture_id,delta_t_10_ms,electrical_period_ms,electrical_frequency_Hz,scope_rpm_if_p7,pilot_rpm,validity,notes
+B_T01,B_T01_period10,28.40,2.840,352.113,3018.1,2988,accepted_at_image_resolution,10 CH1 rising-envelope cycles; local period 2.860 ms; phase delays 0.960/0.940/0.960 ms; local-period angles 120.84/118.32/120.84 deg; Pilot mean of eight sparse UI samples
+B_T02,B_T02_period10,28.40,2.840,352.113,3018.1,2966.4,accepted_with_cursor_note,local2.860ms;phase delays0.980/0.960/0.940ms;shared CH2 cursor mismatch20us;sum362.52deg using local period
+B_T03,B_T03_period10,28.40,2.840,352.113,3018.1,3048,accepted_with_cursor_note,local2.840ms;phase0.960/0.940/0.940ms;two20us shared-edge mismatches cancel;sum360deg
+B_T04,B_T04_period10,21.60,2.160,462.963,3968.3,3972,accepted_at_image_resolution,local2.160ms;phase0.720/0.700/0.740ms=>120/116.67/123.33deg;sum360deg;sharededgesconsistent
+B_T05,B_T05_period10,21.50,2.150,465.116,3986.7,3954,accepted_at_image_resolution,"samecycle local v2=2.180ms;phase0.720/0.720/0.740ms=>118.90/118.90/122.20deg,sum360;previouslocal2.140ms retained"
+B_T06,B_T06_period10,21.6,2.16,462.96296296296293,3968.253968253968,3966,accepted_at_image_resolution,samecyclelocal2.160ms;phase0.720/0.720/0.720ms=>120/120/120deg;sum360

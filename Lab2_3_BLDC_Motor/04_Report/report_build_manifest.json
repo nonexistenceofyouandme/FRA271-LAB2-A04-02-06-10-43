@@ -1,0 +1,23 @@
+{
+  "template_sha256": "5b5b3c1dbc6b633195579be3839d9203d00ee86504e335eaa3fff4f5ec2390b8",
+  "report_sha256": "4b173505ca5cd54f9719ef825c0b5d1ec8febf8a235662f36581f0129fc7c664",
+  "source_parts_preserved": 15,
+  "input_content": "Lab23_Report_Content.md",
+  "graphs": [
+    "A_repeatability",
+    "B_frequency",
+    "B_phase",
+    "C_comparison"
+  ],
+  "qa_renderer": "Microsoft Word native PDF export; packaged render_docx could not locate LibreOffice",
+  "qa_pages": 25,
+  "qa_images": "tmp/lab23_report/final/page-01.png through page-25.png",
+  "visual_qa": "All pages reviewed; plot/table separation and pagination corrected",
+  "broken_local_hyperlinks": [],
+  "names_left_blank": 3,
+  "report_bytes": 2050645,
+  "scripts_sha256": {
+    "build_lab23_report.py": "ea6b035b9c0dc1cc8a453a1bd53d9414cfcb30dc09ef5e8b9bcdf595d5566da5",
+    "plot_report_figures.py": "f1abb7f2596680557c5af47f435b8da4bc8d44c491d77141634214111d8186df"
+  }
+}
